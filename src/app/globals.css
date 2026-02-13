@@ -1,0 +1,38 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+body {
+  font-family: system-ui, sans-serif;
+  background-color: var(--ice-cream);
+  color: #111;
+  line-height: 1.5;
+}
+:root {
+  --white: #ffffff;
+  --black: #111111;
+  --glass: #ffffff00;
+  --color-primary: #F47B25;
+  --ice-cream: #F8F7F5;
+  --dark: #181411;
+  --gray: #6B7280;
+  
+}
+
+#root{
+  background-color: red;
+}
+
+button {
+  cursor: pointer;
+}
